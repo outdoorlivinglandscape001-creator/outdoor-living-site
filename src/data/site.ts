@@ -17,14 +17,14 @@ export const site = {
 };
 
 export const services: { name: string; href?: string }[] = [
-  { name: 'Pools & Spas' },
-  { name: 'Outdoor Kitchens' },
-  { name: 'Pergolas' },
-  { name: 'Fire Features' },
+  { name: 'Pools & Spas', href: '/pools' },
+  { name: 'Outdoor Kitchens', href: '/outdoor-kitchens' },
+  { name: 'Pergolas', href: '/pergolas' },
+  { name: 'Fire Features', href: '/fire-features' },
   { name: 'Water Features' },
   { name: 'Outdoor Lighting' },
   { name: 'Outdoor Sound Systems' },
-  { name: 'Hardscape & Landscape' },
+  { name: 'Hardscape & Landscape', href: '/hardscape' },
   { name: 'Tile' },
   { name: 'Decorative Concrete' },
   { name: 'Poured-in-Place Walls' },
